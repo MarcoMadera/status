@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 194,
-    "timeDay": 76,
-    "timeWeek": 251,
-    "timeMonth": 209,
+    "timeDay": 210,
+    "timeWeek": 249,
+    "timeMonth": 213,
     "timeYear": 194,
     "dailyMinutesDown": {
       "2026-01-10": 11
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 2038,
-    "timeDay": 2019,
-    "timeWeek": 2199,
-    "timeMonth": 2203,
+    "timeDay": 2051,
+    "timeWeek": 2213,
+    "timeMonth": 2194,
     "timeYear": 2090,
     "dailyMinutesDown": {
       "2026-01-10": 11
@@ -51,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 165,
-    "timeDay": 253,
-    "timeWeek": 298,
-    "timeMonth": 196,
+    "timeDay": 104,
+    "timeWeek": 305,
+    "timeMonth": 197,
     "timeYear": 164,
     "dailyMinutesDown": {
       "2026-01-10": 11
@@ -71,8 +71,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 200,
-    "timeDay": 147,
-    "timeWeek": 268,
+    "timeDay": 145,
+    "timeWeek": 274,
     "timeMonth": 240,
     "timeYear": 208,
     "dailyMinutesDown": {
@@ -92,8 +92,8 @@
     "uptimeYear": "100.00%",
     "time": 181,
     "timeDay": 147,
-    "timeWeek": 239,
-    "timeMonth": 196,
+    "timeWeek": 253,
+    "timeMonth": 197,
     "timeYear": 180,
     "dailyMinutesDown": {
       "2026-08-16": 19
@@ -111,10 +111,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 214,
-    "timeDay": 122,
-    "timeWeek": 247,
-    "timeMonth": 264,
-    "timeYear": 223,
+    "timeDay": 256,
+    "timeWeek": 275,
+    "timeMonth": 269,
+    "timeYear": 224,
     "dailyMinutesDown": {
       "2026-01-10": 11
     }
@@ -131,10 +131,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 968,
-    "timeDay": 901,
-    "timeWeek": 961,
-    "timeMonth": 965,
-    "timeYear": 986,
+    "timeDay": 870,
+    "timeWeek": 967,
+    "timeMonth": 963,
+    "timeYear": 985,
     "dailyMinutesDown": {
       "2026-01-10": 11
     }
